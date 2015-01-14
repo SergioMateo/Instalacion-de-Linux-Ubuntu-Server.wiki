@@ -9,4 +9,16 @@ Pulsamos en **Nueva** para crear una nueva máquina virtual.
 ![VirtualBox Nombre de la máquina](http://grabilla.com/0510e-ed8ab31f-549a-454c-9b36-4f1f909dc7e9.jpg)  
 A continuación le damos un nombre a nuestra nueva máquina.  
 
+![VirtualBox Asignación de memoria RAM](http://grabilla.com/0510e-e113e22b-8f5d-4d5a-b4a4-a840007bf231.jpg)  
+Le asignamos la cantidad de memoria RAM que necesitemos.  
+
+![VirtualBox Selección de disco duro](http://grabilla.com/0510e-c1482b7e-3e6c-4b98-8454-d50eced3eea0.jpg)  
+Seleccionamos la opción de crear un disco virtual ahora con la recomendación de 8Gb.  
+
+![VirtualBox Selección del tipo de diso duro](http://grabilla.com/0510e-10e65305-5725-4a00-9cf4-bf5b355f097b.jpg)  
+Seleccionamos la opción marcada por defecto.  
+
+![VirtualBox Reserva de memoria](http://grabilla.com/0510e-cc08136c-6fd9-47be-8626-9704ebc8b08e.jpg)  
+Seleccionamos la opción de **Reservado dinámicamente**. De este manera iremos ocupando espacio en el disco conforme lo vayamos necesitando hasta los 8Gb.  
+
 
