@@ -6,7 +6,7 @@ Una vez instalado VirtualBox, lo iniciamos y nos mostrará la siguiente ventana:
 ![Ventana inicio de VirtualBox](http://grabilla.com/0510e-5e1203f8-8246-4f02-ace3-42622b86fa05.jpg)  
 Pulsamos en **Nueva** para crear una nueva máquina virtual.  
 <br /><br />
-![VirtualBox Nombre de la máquina](http://grabilla.com/0510e-ed8ab31f-549a-454c-9b36-4f1f909dc7e9.jpg)  
+![VirtualBox Nombre de la máquina](http://grabilla.com/0510f-6ff9a8f7-b075-4c8b-b10f-0de48a268b2e.jpg)  
 A continuación le damos un nombre a nuestra nueva máquina.  
 <br /><br />
 ![VirtualBox Asignación de memoria RAM](http://grabilla.com/0510e-e113e22b-8f5d-4d5a-b4a4-a840007bf231.jpg)  
@@ -36,7 +36,38 @@ Con las teclas de dirección seleccionamos nuestro idioma y pulsamos **INTRO**
 ![Instalar Ubuntu Server](http://grabilla.com/0510f-6ad12677-12eb-40f7-90ac-654f42c14f38.jpg)  
 Seleccionamos **Instalar Ubuntu Server**  
 <br /><br />  
-
+![Selección de nuestra ubicación](http://grabilla.com/0510f-8cc5a6a4-67b1-4d60-8806-3883a897448c.jpg)  
+Sleccionamos nuestra ubicación.  
+<br /><br />  
+![Selección de teclado](http://grabilla.com/0510f-3f7fcce4-05cf-438a-a70c-b462bec97faa.jpg)  
+A continuación seleccionamos nuestro teclado. Tenemos dos opciones, pulsando no seleccionamos el teclado de una lista y pulsando si, seguiremos unas instrucciones para que el sistema detecte el tipo de teclado que usamos.  
+<br /><br />   
+![Instalación ubuntu server](http://grabilla.com/0510f-e9a1f21c-3afe-427c-9a54-b4ff5ca75902.jpg)  
+Tras la selección de teclado continuará con la instación.  
+<br /><br />
+![Selección del nombre de la máquina](http://grabilla.com/0510f-df203d4e-c552-4b5c-89ed-7503b67f6e6e.jpg)  
+Cuando nos lo solicite le asignamos un nombre a la máquina.  
+<br /><br />
+![Selección del nombre de usuario](http://grabilla.com/0510f-ebb7654d-c088-41f1-8849-f2a81ccce558.jpg)  
+Seguidamente elegimos un nombre de usuario y una contraseña.  
+<br /><br />
+![Cifrado de la carpeta personal](http://grabilla.com/0510f-aa8d36ab-7b3e-42fc-acd7-7b4e8eace183.jpg)  
+En nuestro caso no queremos cifrar la carpeta personal.  
+<br /><br />
+![Particionado del disco](http://grabilla.com/0510f-5a82556c-e572-4e1f-958d-f2f3cbcc18b4.jpg)  
+Seleccionamos el modo guiado y la totalidad del disco y si toda la información es correcta finalizamos la partición y comenzará la copia de datos.  
+<br /><br />
+![Selección de programas a instalar](http://grabilla.com/0510f-edbc192e-be0b-434e-83eb-0b8cdbdc8f34.jpg)   
+En la pantalla d selección de programas podemos seleccionar los programas que queremos instalar con la compilación, nosotros seleccionamos la opcion de instalción manual para instalar más tarde los programas conforme los necesitemos.  
+<br /><br />
+![Pantalla aptitude](http://grabilla.com/0510f-5c92c0f2-2389-4045-8869-88517140a989.jpg)  
+Al seleccionar la instalación manual de los paquetes, se nos abrirá una pantalla de información del repositorio. La cerramos pulsando **q**, esto copiará el repositorio a nuestra compilación.  
+<br /><br />
+![Pantalla de arranque GRUB](http://grabilla.com/0510f-aa76a13c-644e-4f7b-8cf8-5927b1a22c56.jpg)  
+Como estamos en una VM y es el único SO, podemos instalar el arranque GRUB.  
+<br /><br />
+![Pantalla login ubuntu server](http://grabilla.com/0510f-391d8009-2517-46f3-bd3d-5670705f93ba.jpg)  
+Una vez finalizada la instalación se reiniciara la VM y nos pedirá el login.
 
 
 
