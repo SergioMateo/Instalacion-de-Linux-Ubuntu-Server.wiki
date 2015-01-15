@@ -26,6 +26,16 @@ En esta ventana podemos modificar el nombre de la compilación o el tamaño que 
 <br /><br />
 ![VirtualBox Nueva máquina virtual creada](http://grabilla.com/0510e-8cd30c6e-53bd-4abc-880d-0410ebe9dffd.jpg)   
 Ahora tan solo tenemos que iniciar la nueva máquina virtual que hemos creado para comenzar con la instalación.  
+<br /><br />  
+![Selección de la imagen del SO](http://grabilla.com/0510f-24460108-2d25-4c93-a861-8f9f5dd48540.jpg)  
+A continuación seleccionamos la imagen que vamos a instalar y pulsamos iniciar.  
+<br /><br />  
+![Pantalla de selección de idioma](http://grabilla.com/0510f-af109155-9978-4c57-89bb-9edb16f536d3.jpg)  
+Con las teclas de dirección seleccionamos nuestro idioma y pulsamos **INTRO**  
+<br /><br />  
+![Instalar Ubuntu Server](http://grabilla.com/0510f-6ad12677-12eb-40f7-90ac-654f42c14f38.jpg)  
+Seleccionamos **Instalar Ubuntu Server**  
+
 
 
 
