@@ -35,6 +35,7 @@ Con las teclas de dirección seleccionamos nuestro idioma y pulsamos **INTRO**
 <br /><br />  
 ![Instalar Ubuntu Server](http://grabilla.com/0510f-6ad12677-12eb-40f7-90ac-654f42c14f38.jpg)  
 Seleccionamos **Instalar Ubuntu Server**  
+<br /><br />  
 
 
 
